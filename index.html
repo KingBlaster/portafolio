@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Santiago Urrutia (KingBlaster) | Portafolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="assets/fox.ico" type="image/x-icon">
+</head>
+<body>
+  <!-- Indicador lateral animado (Slider de secciones) -->
+  <nav class="side-slider" aria-label="Navegación por secciones">
+    <div class="slider-track">
+      <div class="slider-thumb" id="slider-thumb"></div>
+    </div>
+    <ul class="slider-dots">
+      <li><button class="dot active" data-index="0" aria-label="Ir a Inicio"><span>Inicio</span></button></li>
+      <li><button class="dot" data-index="1" aria-label="Ir a Sobre mí"><span>Sobre mí</span></button></li>
+      <li><button class="dot" data-index="2" aria-label="Ir a Qué hago"><span>Qué hago</span></button></li>
+      <li><button class="dot" data-index="3" aria-label="Ir a Proyectos"><span>Proyectos</span></button></li>
+      <li><button class="dot" data-index="4" aria-label="Ir a Contacto"><span>Contacto</span></button></li>
+    </ul>
+  </nav>
+
+  <!-- Contenedor principal tipo "página sin fin" (las secciones se deslizan/transicionan sin scroll tradicional) -->
+  <main class="viewport" id="viewport">
+    
+    <!-- SECCIÓN 0: INICIO -->
+    <section class="slide active" data-index="0" data-accent="aqua">
+      <div class="slide-content">
+        <div class="text-col">
+          <span class="tag">Santiago Urrutia · Córdoba, AR</span>
+          <h1>KingBlaster<span class="accent-dot">.</span></h1>
+          <p class="subtitle">Creador Digital, Modelador 3D &amp; Piloto de Drone. Combino visión tecnológica, diseño y producción audiovisual para proyectos freelance.</p>
+          <div class="actions">
+            <button class="btn primary" onclick="goToSlide(3)">Ver proyectos</button>
+            <button class="btn ghost" onclick="goToSlide(4)">Contactar</button>
+          </div>
+        </div>
+        <div class="visual-col">
+          <div class="tilt-card" data-tilt>
+            <div class="glow-bg"></div>
+            <canvas class="mini-3d" data-shape="icosahedron" data-color="#31C467"></canvas>
+            <!-- Si prefieres usar tu propia imagen PNG, reemplaza el <canvas> de arriba por:
+            <img src="tu-render.png" alt="Render 3D" class="render-png" /> -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 1: SOBRE MÍ -->
+    <section class="slide" data-index="1" data-accent="apple">
+      <div class="slide-content">
+        <div class="text-col">
+          <span class="tag">01 / Sobre mí</span>
+          <h2>Visión creativa <br><span class="accent-text">y técnica.</span></h2>
+          <p>Soy Santiago Urrutia (KingBlaster). Hago modelado 3D, edición de video e imagen, y soy piloto de drone para mi propia marca <strong>aetherdronefilms.com</strong>. Además, estoy dando mis primeros pasos creando mods para Steam Workshop.</p>
+          <ul class="skills-list">
+            <li>Modelado 3D</li>
+            <li>Piloto de Drone</li>
+            <li>Edición Video &amp; Foto</li>
+            <li>Photoshop &amp; Illustrator</li>
+            <li>Steam Workshop</li>
+          </ul>
+        </div>
+        <div class="visual-col">
+          <div class="tilt-card" data-tilt>
+            <div class="glow-bg"></div>
+            <canvas class="mini-3d" data-shape="torus" data-color="#98F527"></canvas>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 2: QUÉ HAGO -->
+    <section class="slide" data-index="2" data-accent="aqua">
+      <div class="slide-content">
+        <div class="text-col">
+          <span class="tag">02 / Qué hago</span>
+          <h2>De la idea <br><span class="accent-text">al render.</span></h2>
+          <div class="cards-grid">
+            <div class="mini-card">
+              <h3>Modelado 3D &amp; Assets</h3>
+              <p>Diseños y modelos 3D que comparto en Instagram y próximamente assets para itch.io.</p>
+            </div>
+            <div class="mini-card">
+              <h3>Drone &amp; Audiovisual</h3>
+              <p>Tomas aéreas, edición de video e imagen para Aether Drone Films.</p>
+            </div>
+            <div class="mini-card">
+              <h3>Mods &amp; Game Dev</h3>
+              <p>Creación de mods para Steam Workshop y experimentación interactiva.</p>
+            </div>
+            <div class="mini-card">
+              <h3>Diseño &amp; Web</h3>
+              <p>Ilustración digital, retoque en Photoshop/Illustrator y desarrollo web.</p>
+            </div>
+          </div>
+        </div>
+        <div class="visual-col">
+          <div class="tilt-card" data-tilt>
+            <div class="glow-bg"></div>
+            <canvas class="mini-3d" data-shape="octahedron" data-color="#31C467"></canvas>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 3: PROYECTOS -->
+    <section class="slide" data-index="3" data-accent="apple">
+      <div class="slide-content">
+        <div class="text-col">
+          <span class="tag">03 / Proyectos</span>
+          <h2>Trabajo <span class="accent-text">y marcas.</span></h2>
+          <div class="projects-list">
+            <a href="https://aetherdronefilms.com" target="_blank" rel="noopener noreferrer" class="project-item">
+              <div>
+                <h3>Aether Drone Films</h3>
+                <p>Mi marca de filmación aérea con drone y producción audiovisual.</p>
+              </div>
+              <span class="arrow">↗</span>
+            </a>
+            <a href="https://instagram.com/drawer_legendary" target="_blank" rel="noopener noreferrer" class="project-item">
+              <div>
+                <h3>@drawer_legendary</h3>
+                <p>Portafolio digital en Instagram con mis modelos y diseños 3D.</p>
+              </div>
+              <span class="arrow">↗</span>
+            </a>
+            <a href="#" class="project-item">
+              <div>
+                <h3>Steam Workshop &amp; itch.io</h3>
+                <p>Mods en desarrollo y próximos packs de assets 3D.</p>
+              </div>
+              <span class="arrow">↗</span>
+            </a>
+          </div>
+        </div>
+        <div class="visual-col">
+          <div class="tilt-card" data-tilt>
+            <div class="glow-bg"></div>
+            <div class="render-carousel">
+              <img src="assets/aether-logo.png" alt="Aether Drone Films" class="render-png active" />
+              <img src="assets/portal.png" alt="Portal 3D" class="render-png" />
+              <img src="assets/fox.ico" alt="Icono Fox" class="render-png" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 4: CONTACTO -->
+    <section class="slide" data-index="4" data-accent="aqua">
+      <div class="slide-content">
+        <div class="text-col">
+          <span class="tag">04 / Contacto</span>
+          <h2>¿Trabajamos <br><span class="accent-text">juntos?</span></h2>
+          <p>Disponible para proyectos freelance, modelado 3D, edición o vuelos de drone en Córdoba y remoto.</p>
+          <div class="actions">
+            <a href="mailto:santiurba@outlook.com" class="btn primary">Enviar correo</a>
+          </div>
+          <div class="social-links" aria-label="Redes sociales">
+            <a href="https://www.linkedin.com/in/santiago-urrutia-91b284284/" target="_blank" rel="noopener noreferrer" class="social-btn" title="LinkedIn" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+            </a>
+            <a href="https://www.instagram.com/drawer_legendary/" target="_blank" rel="noopener noreferrer" class="social-btn" title="Instagram" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3z"/></svg>
+            </a>
+            <a href="https://kingblaster3d.itch.io/" target="_blank" rel="noopener noreferrer" class="social-btn" title="itch.io" aria-label="itch.io">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3.13 2.38C2.14 2.98 1.02 4.65 1 5.56v1.18c0 1.48 1.38 2.79 2.63 2.79 1.5 0 2.75-1.24 2.75-2.74 0 1.5 1.21 2.74 2.71 2.74 1.51 0 2.67-1.24 2.67-2.74 0 1.5 1.25 2.74 2.75 2.74 1.5 0 2.71-1.24 2.71-2.74 0 1.5 1.25 2.74 2.75 2.74 1.25 0 2.63-1.31 2.63-2.79V5.56c-.02-.91-1.14-2.58-2.13-3.18H3.13zm2.68 8.35c-.55.34-1.22.54-1.93.54-.39 0-.77-.07-1.12-.2v7.86c0 1.49 1.15 2.69 2.65 2.69h13.18c1.5 0 2.65-1.2 2.65-2.69v-7.86c-.35.13-.73.2-1.12.2-.71 0-1.38-.2-1.93-.54-.56.34-1.22.54-1.93.54-.71 0-1.38-.2-1.93-.54-.56.34-1.22.54-1.93.54-.71 0-1.38-.2-1.93-.54-.56.34-1.22.54-1.93.54-.71 0-1.38-.2-1.93-.54-.55.34-1.22.54-1.93.54-.71 0-1.38-.2-1.93-.54zM9.5 13h5l1.5 2.5h-2V19h-4v-3.5H8L9.5 13z"/></svg>
+            </a>
+            <a href="https://steamcommunity.com/id/KingBlaster-/" target="_blank" rel="noopener noreferrer" class="social-btn" title="Steam" aria-label="Steam">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 1 10 10 10 10 0 0 1-10 10c-4.6 0-8.45-3.08-9.64-7.27l3.83 1.58a2.84 2.84 0 0 0 2.78 2.27c1.56 0 2.83-1.27 2.83-2.83v-.13l3.4-2.43h.08c2.08 0 3.77-1.69 3.77-3.77s-1.69-3.77-3.77-3.77-3.78 1.69-3.78 3.77v.05l-2.37 3.46-.16-.01c-.59 0-1.14.18-1.6.49L2 11.2C2.43 6.05 6.73 2 12 2m-4.25 14.37l-1.33-.55c.24.49.68.87 1.24 1.03 1.06.31 2.17-.29 2.48-1.35.15-.51.09-1.05-.16-1.51-.25-.46-.67-.8-1.18-.95-.51-.15-1.03-.09-1.48.14l1.38.57c.78.32 1.15 1.21.83 1.99-.32.78-1.21 1.15-1.98.83m8.53-6.95c0-1.25-1.02-2.26-2.27-2.26-1.25 0-2.26 1.01-2.26 2.26 0 1.25 1.01 2.27 2.26 2.27 1.25 0 2.27-1.02 2.27-2.27m-3.97 0c0-.94.76-1.7 1.7-1.7.94 0 1.7.76 1.7 1.7 0 .94-.76 1.7-1.7 1.7-.94 0-1.7-.76-1.7-1.7z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="visual-col">
+          <div class="tilt-card" data-tilt>
+            <div class="glow-bg"></div>
+            <canvas class="mini-3d" data-shape="icosahedron" data-color="#31C467"></canvas>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <div class="scroll-hint" id="scroll-hint">
+    <span>Desliza para explorar</span>
+    <div class="mouse-icon"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
